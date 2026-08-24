@@ -55,7 +55,7 @@ class Roles(commands.Cog):
         role = await ctx.guild.create_role(name=name)
 
         try:
-            positions = {role: 154}
+            positions = {role: 164}
             await ctx.guild.edit_role_positions(positions)
         except discord.errors.HTTPException as e:
             print(f"Warning: Could not reposition role (may need higher permissions): {e}")
